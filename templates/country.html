@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        th{
+            padding: 10px;
+        }
+        td{
+            padding: 10px;
+        }
+        table{
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+       <h1>country and capital</h1>
+    <table border="3px">
+        <tr>
+            <th>Country id</th>
+            <th>Country name</th>
+            <th>capital id</th>
+            <th>capital name</th>
+        </tr>
+        {% for CO in QSLCO %}
+<tr>
+    <td>{{ CO.Country_id }}</td>
+    <td>{{ CO.Country_name }}</td>
+    <td>{{ CO.capital.Capital_id }}</td>
+    <td>{{ CO.capital.Capital_name }}</td>
+</tr>
+{% endfor %}
+    </table>
+    
+
+    </center>
+</body>
+</html>
